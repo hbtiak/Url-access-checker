@@ -1,7 +1,6 @@
-[server]
-address = "127.0.0.1"
-port = 8501
-headless = true
+[client]
+toolbarMode = "minimal"
+showErrorDetails = false
 
 [browser]
 gatherUsageStats = false
