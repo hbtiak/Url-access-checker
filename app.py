@@ -8,13 +8,21 @@ import streamlit as st
 st.set_page_config(page_title="URL Availability Checker", page_icon="🔎", layout="wide")
 
 # --------------------------------------------------------------------------- #
-# HIDE GITHUB ICON, FORK BUTTON, AND TOP-RIGHT MENU
+# HIDE GITHUB ICON, FORK BUTTON, TOP-RIGHT MENU, AND HAMBURGER MENU
 # --------------------------------------------------------------------------- #
 hide_github_style = """
     <style>
+    /* 1. Hide the top header bar (Fork, GitHub, etc.) */
     header { visibility: hidden !important; }
+    
+    /* 2. Hide the viewer badge container */
     .viewerBadge_container__1QSob { display: none !important; }
+    
+    /* 3. Hide the footer */
     footer { visibility: hidden !important; }
+
+    /* 4. Hide the top-right hamburger menu (Settings, Reboot, Delete) */
+    #MainMenu { visibility: hidden !important; }
     </style>
 """
 st.markdown(hide_github_style, unsafe_allow_html=True)
